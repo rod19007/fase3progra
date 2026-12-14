@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/styles.css" rel="stylesheet"><title>Componentes Bootstrap | To-Do List</title></head>
+<body data-page="componentes"><div id="app-header"></div><main class="container py-4 py-lg-5">
+<div class="page-heading"><span class="eyebrow">BOOTSTRAP 5</span><h1>Popovers, Tooltips y Toasts</h1><p class="text-secondary">Conoce estos componentes y prueba ejemplos interactivos.</p></div>
+<section class="content-card mb-4"><h2 class="section-title">Prueba los componentes</h2><p class="text-secondary">Interactúa con los botones para observar el comportamiento de cada componente.</p>
+<div class="row g-3">
+ <div class="col-md-4"><div class="demo-card h-100"><div class="demo-icon"><i class="bi bi-chat-square-text"></i></div><h3>Popover</h3><p>Muestra contenido adicional al hacer clic en un elemento.</p><button class="btn btn-primary" data-bs-toggle="popover" data-bs-title="Popover de ejemplo" data-bs-content="Puedes incluir una explicación breve, enlaces o información complementaria.">Probar popover</button></div></div>
+ <div class="col-md-4"><div class="demo-card h-100"><div class="demo-icon"><i class="bi bi-info-circle"></i></div><h3>Tooltip</h3><p>Presenta una pista breve cuando el usuario coloca el cursor.</p><button class="btn btn-outline-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Esta es una descripción breve.">Pasa el cursor aquí</button></div></div>
+ <div class="col-md-4"><div class="demo-card h-100"><div class="demo-icon"><i class="bi bi-bell"></i></div><h3>Toast</h3><p>Notifica una acción sin interrumpir la actividad actual.</p><button class="btn btn-outline-primary" id="demo-toast-button">Mostrar notificación</button></div></div>
+</div></section>
+<section class="content-card"><h2 class="section-title">Tabla comparativa</h2><div class="table-responsive"><table class="table align-middle comparison-table"><thead><tr><th>Componente</th><th>¿Qué muestra?</th><th>¿Cómo se activa?</th><th>Uso recomendado</th></tr></thead><tbody>
+<tr><th>Popover</th><td>Contenido ampliado dentro de un pequeño panel.</td><td>Clic o interacción configurada.</td><td>Ayuda contextual, detalles o información extra.</td></tr>
+<tr><th>Tooltip</th><td>Una pista corta junto al elemento.</td><td>Generalmente al pasar el cursor o enfocar.</td><td>Explicar iconos, botones y controles.</td></tr>
+<tr><th>Toast</th><td>Notificación breve y temporal.</td><td>Se muestra mediante JavaScript.</td><td>Confirmar guardados, cambios o errores.</td></tr>
+</tbody></table></div>
+<div class="code-note"><strong>Ejemplo HTML de Bootstrap:</strong><code class="d-block mt-2">&lt;button type="button" data-bs-toggle="tooltip" title="Información"&gt;Ayuda&lt;/button&gt;</code><code class="d-block mt-2">const tooltip = new bootstrap.Tooltip(elemento);</code></div>
+</section>
+</main><div id="app-footer"></div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="app-toast" class="toast border-0 shadow" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"><i class="bi bi-check-circle-fill text-success me-2"></i><span id="toast-message">Listo.</span></div><button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="assets/js/app.js"></script></body></html>
